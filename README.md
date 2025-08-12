@@ -22,7 +22,3 @@ This project demonstrates a brute force attack on the OWASP Bricks vulnerable we
 - Implement CAPTCHA
 - Add account lockout after multiple failed attempts
 - Enforce strong password policies
-
-## Screenshots
-![Burp Suite Intruder](screenshots/bricks_intruder.png)
-![Attack Results](screenshots/bricks_results.png)
